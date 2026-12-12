@@ -1,0 +1,1 @@
+- **Modification notice.** `NOTICE.md` says this is a modified version of OpenTodo and lists the changes; Source code in Settings opens this repository.
